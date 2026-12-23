@@ -1,0 +1,12 @@
+{
+  "name": "loyic-ides-btp-ema2-abap",
+  "version": "1.0.0",
+  "description": "Loyic-IDES-BTP-EMA2-ABAP",
+  "repositoryLayout": {
+    "format": "json",
+    "formatVersion": "6",
+    "keepClient": "false",
+    "metaInformation": ".gctsmetadata/",
+    "tableContent": "true"
+  }
+}
